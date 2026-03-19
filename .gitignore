@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+
+# Environment
+.env
+venv/
+
+# Data files
+*.csv
+
+# Model checkpoints
+results/
+
+# Weights & Biases
+wandb/
+
+# LaTeX build artifacts
+*.aux
+*.log
